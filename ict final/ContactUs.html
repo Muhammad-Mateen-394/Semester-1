@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>HTML Practice</title>
+
+</head>
+<head>
+  <style>
+    
+input[type=text],
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  margin-top: 6px;
+  margin-bottom: 16px;
+  resize: vertical;
+}
+
+input[type=submit] {
+  background-color: #3E001F;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+input[type=submit]:hover {
+  background-color: #3E001F;
+}
+
+.container {
+  border-radius: 5px;
+  background-color: black;
+  color:white;
+  padding: 10px;
+}
+
+button{
+  padding :10px;
+  background-color: #444;
+  align-items: flex-end;
+  border-radius: 10%;
+}
+a {
+  text-decoration: none;
+  color:white
+}
+
+button:hover{
+  padding: 12px;
+}
+</style>
+</head>
+
+<body>
+ <div style="align-items: flex-end;">
+   <button><a href="INDEX.HTML">Home </a></button>
+   <button><a href="AboutUs.html">About Us </a></button>
+   <button><a href="ContactUs.html">Contact Us </a></button>
+ </div>
+<div class="container">
+  <div style="text-align:center">
+    <h2>Contact Us</h2>
+    <p>Your advice is precious to us:</p>
+  </div>
+  <div>
+    <form action="/action_page.php">
+      <label for="fname">First Name</label>
+      <input type="text" id="fname" name="firstname" placeholder="Your name..">
+    </div>      
+    <div><label for="lname">Last Name</label>
+      <input type="text" id="lname" name="lastname" placeholder="Your last name..">   
+    </div>
+<div> 
+    <label for="gender">Gender </label>
+        <select id="gender" name="Gender">
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+        </select>
+</div>
+<div>
+<label for="subject">Subject</label>
+        <textarea id="subject" name="subject" placeholder="Please write " style="height:88px"></textarea>
+        <input type="submit" value="Submit" onclick="alert('Your feedback has been submitted!')">
+      </form>
+</div>
+  
+</div>
+
+ 
+</div>
+</body>
+
+</html>

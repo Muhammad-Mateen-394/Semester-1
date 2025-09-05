@@ -1,0 +1,10 @@
+﻿  main.cpp
+D:\visual studio projects\Candy Crush\Candy Crush\main.cpp(21,68): warning C4244: 'return': conversion from '_Rep' to 'double', possible loss of data
+D:\visual studio projects\Candy Crush\Candy Crush\main.cpp(21,68): warning C4244:         with
+D:\visual studio projects\Candy Crush\Candy Crush\main.cpp(21,68): warning C4244:         [
+D:\visual studio projects\Candy Crush\Candy Crush\main.cpp(21,68): warning C4244:             _Rep=__int64
+D:\visual studio projects\Candy Crush\Candy Crush\main.cpp(21,68): warning C4244:         ]
+D:\visual studio projects\Candy Crush\Candy Crush\main.cpp(39,2): warning C4551: function call missing argument list
+D:\visual studio projects\Candy Crush\Candy Crush\main.cpp(239,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+D:\visual studio projects\Candy Crush\Candy Crush\main.cpp(631,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  Candy Crush.vcxproj -> D:\visual studio projects\Candy Crush\x64\Debug\Candy Crush.exe

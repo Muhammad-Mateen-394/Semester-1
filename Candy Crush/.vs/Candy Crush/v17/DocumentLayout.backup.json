@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\visual studio projects\\Candy Crush\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0695D44B-2291-4AEF-B9A7-6D14BCE58BFC}|Candy Crush\\Candy Crush.vcxproj|D:\\visual studio projects\\Candy Crush\\Candy Crush\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0695D44B-2291-4AEF-B9A7-6D14BCE58BFC}|Candy Crush\\Candy Crush.vcxproj|solutionrelative:Candy Crush\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\visual studio projects\\Candy Crush\\Candy Crush\\main.cpp",
+              "RelativeDocumentMoniker": "Candy Crush\\main.cpp",
+              "ToolTip": "D:\\visual studio projects\\Candy Crush\\Candy Crush\\main.cpp",
+              "RelativeToolTip": "Candy Crush\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-05-07T07:00:15.496Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

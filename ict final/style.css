@@ -1,0 +1,177 @@
+.navbar{
+    background-color: #071111;
+    height: 80px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    border: border-box;
+    display:flex;
+    font-size: small;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.navlogo { 
+    height: 50px;
+    width: 100px;
+}
+
+.logo {
+
+    background-image: url(image3.png);
+    background-size: cover;
+    height: 50px;
+    width: 100px;
+    color:white;
+    margin-bottom: 10px;
+    /* margin-left: 10px; */
+     margin-right: 20px; 
+
+}
+
+.border{
+    border: 0.40px solid transparent;
+}
+
+.border:hover{
+    border: 0.25px solid white;
+}
+
+.add {
+    color: #cccc;
+    font-size: 0.85rem;
+
+}
+
+.nav-address {
+    align-items: center;
+    display: flex;
+     margin: 10px; 
+}
+
+.nav-search {
+    margin-left: 20px;
+    display: flex;
+    justify-content: space-evenly; 
+    width: 520px;
+    height: 30px;
+    border-radius: 3px;
+}
+
+.nav-search:hover{
+    border: 2px solid #febd68;
+}
+
+
+
+
+.search-icon {
+    width: 38px;
+     border-top-right-radius: 3px; 
+     border-bottom-right-radius: 3px; 
+    background-color: #febd68;
+    justify-items: center;
+    align-items: center;
+    font-size: 1.3rem;
+}
+
+.searchinput{
+    
+    width:510px;
+    border: none;
+}
+
+.All{
+
+    border-top-left-radius:4px ;
+    border-bottom-left-radius: 4px;
+    border: none;
+}
+
+.info a {
+    color:#cccc;
+    text-decoration: none;
+    justify-items: center;
+    align-items: center;
+    margin-left: 40px;
+}
+
+
+
+/*END HEADER */
+
+
+.firstimage{
+    background-image: url(images.jpg);
+    height: 600px;
+    background-size: cover;
+}
+
+.types {
+    background-color: black;
+    display: flex;
+    justify-content:space-evenly;
+}
+
+
+.box {
+    height: 380px;
+    margin-top: 10px;
+    background-color:rgb(33,31,31);
+    width: 31%;
+    border: 2px solid #5c5454;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+}
+
+.box:hover{
+    padding: 5px 5px 5px 5px;
+    transition: all;
+    transform: scale(0.88);
+    transition-duration:1s ;
+}
+
+
+
+.box-image{
+    margin-left: 5px;
+    height: 270px;;
+    width:93%;
+    justify-content: center;
+    align-items: center;
+}
+
+.box-image:hover{
+    border: 2px solid rgb(33, 31, 31);
+    transition: all;
+    padding: 5px 5px 5px 5px;
+    transition-duration: 1000ms;
+    color: white;
+}
+
+.spacing{
+    margin-left: 8px;
+    color: #cdb9b96b;
+}
+
+
+.footer-panel1{
+    margin-top: 20px ;
+    background-color:rgb(33,31,31);
+    color:#dddd;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height:280px;
+}
+
+.companyname{
+    margin-bottom: 30px;
+    margin-left: 20px;
+    margin-top: 0%;
+}
+
+
+
+
+
+
